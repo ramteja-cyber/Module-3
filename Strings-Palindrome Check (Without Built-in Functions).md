@@ -30,8 +30,6 @@ else:
 
 ## Output
 
-![Question-4 Output](screenshots/Question-4-output.png)
-
 ```text
 Original string: google
 Reversed string: elgoog

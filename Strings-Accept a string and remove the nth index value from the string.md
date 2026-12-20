@@ -34,8 +34,6 @@ print("Modified string:", modified)
 
 ## Output
 
-![Question-3 Output](screenshots/Question-3-output.png)
-
 ```text
 Enter a string: Python
 Enter the index to remove: 2

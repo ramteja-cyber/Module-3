@@ -23,8 +23,6 @@ print("Is 8 in tuple?", 8 in x)
 
 ## Output
 
-![Question-5 Output](screenshots/Question-5-output.png)
-
 ```text
 Tuple: ('p', 'y', 't', 'h', 'o', 'n', 1, 2, 3, 5)
 Is 'n' in tuple? True

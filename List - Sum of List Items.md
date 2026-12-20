@@ -22,8 +22,6 @@ print("Sum of list items:", total)
 
 ## Output
 
-![Question-1 Output](screenshots/Question-1-output.png)
-
 ```text
 List: [10, 20, 30, 40, 50]
 Sum of list items: 150

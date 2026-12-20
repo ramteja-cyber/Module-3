@@ -33,8 +33,6 @@ print("Words without 'e':", l1)
 
 ## Output
 
-![Question-2 Output](screenshots/Question-2-output.png)
-
 ```text
 Original list: ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
 Words without 'e': ['goal', 'sit']
