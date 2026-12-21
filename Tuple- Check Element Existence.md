@@ -1,6 +1,6 @@
 # Tuple in Python: Check Element Existence
 
-## 🎯 Aim
+## 🎯 Aim.
 To write a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
 
 ## 🧠 Algorithm
